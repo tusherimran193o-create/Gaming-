@@ -1,2 +1,2 @@
 # Gaming-
-This game is vary usd for dangaras for helth and main so be care full 
+This game vary usd for dangaras for helth and maind so be care full 
